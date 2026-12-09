@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=36&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=NARAKA+BLADEPOINT+OVERLAY%3BPORTABLE+WINDOWS+X64%3BLOCAL+CONFIGURATION+PROFILES" width="100%" alt="Naraka Bladepoint Overlay · Portable Windows x64 · Local configuration profiles" /></p>
 
 <p align="center">
-  <a href="https://gitapp.best/app/naraka-bladepoint-overlay-suite-x64"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-NARAKA%20OVERLAY-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Naraka Bladepoint Overlay" /></a>
+  <a href="https://gitapp.shop/app/naraka-bladepoint-overlay-suite-x64"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-NARAKA%20OVERLAY-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Naraka Bladepoint Overlay" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
@@ -44,7 +44,7 @@ Naraka Bladepoint Overlay is a standalone Windows x64 overlay package for Naraka
 
 ## Quick start
 
-1. Open the [Naraka Bladepoint Overlay package page](https://gitapp.best/app/naraka-bladepoint-overlay-suite-x64).
+1. Open the [Naraka Bladepoint Overlay package page](https://gitapp.shop/app/naraka-bladepoint-overlay-suite-x64).
 2. Choose the setup command shown on the page, or download the standalone ZIP archive and extract it to a local folder.
 3. Review `config/settings.json` and run the application.
 
@@ -69,7 +69,7 @@ The source documents this default `config/settings.json` profile:
 ```
 
 <p align="center">
-  <a href="https://gitapp.best/app/naraka-bladepoint-overlay-suite-x64"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-NARAKA%20OVERLAY-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Naraka Bladepoint Overlay" /></a>
+  <a href="https://gitapp.shop/app/naraka-bladepoint-overlay-suite-x64"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-NARAKA%20OVERLAY-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Naraka Bladepoint Overlay" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
